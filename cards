@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+        .card{
+            border: solid 2px black;
+        }
+    </style>
+</head>
+<body>
+    
+<h1>Meu Site</h1>
+
+<div class="container">
+    <div class="card">
+
+        <h2>Título</h2>
+        <p>tets</p>
+    
+    </div>
+</div>
+
+<button>Confirmar</button>
+
+
+    <script>
+
+let items= [
+    
+{
+    tittle: "Titulo 1",
+    content: "Conteúdo 1"
+    },
+{
+    tittle: "Titulo 2",
+    content: "Conteúdo 2"
+    },
+{ 
+    tittle: "Titulo 3",
+    content: "Conteúdo 3"
+    }
+]
+
+  for (let contador = 0; contador <  items.length; contador++) {
+    console.log(contador) 
+
+    let card = document.createElement("div")
+    div.className = card
+
+    let h2 = document.createElement("h2")
+    h2.textContent = items[contador].tittle
+
+    let p = document.createElement("div")
+    p.textContent = items[contador].content
+    card.appendChild(h2)
+    card.appendChild(p)
+
+    console.log(h2)
+    console.log(p)
+    console.log(div)
+
+    let container = document.getElementVyId("container") 
+
+    container.appendChild(card)
+
+    items[0].tittle
+}
+
+
+    let button = document.getelementById("my-imput")
+    let input = document.getelementById("my-imput")
+    let msg = document.getelementById("msg")
+
+function onCLiked() {
+    let inputValue = inputValue
+    msg.textContent = inputValue
+}
+
+
+
+    </script>
+</body>
+</html>
